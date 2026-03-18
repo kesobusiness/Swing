@@ -1,0 +1,5 @@
+{
+  "name": "Swing",
+  "description": "A next-generation social platform bridging visual expression and real-time messaging.",
+  "requestFramePermissions": ["camera", "microphone"]
+}
